@@ -10,7 +10,7 @@ SecureLearn giúp giảng viên xây dựng học liệu trực quan (bài giả
 
 - **Môn học:** CSE122
 - **Nhóm:** Team Starbucks (`teamstarbuckss`)
-- **Thành viên:** Trần Thị Mai (nhóm trưởng), Lê Châu An
+- **Thành viên:** Trần Thị Mai, Lê Châu An
 - **Giảng viên hướng dẫn:** Kiều Tuấn Dũng
 
 ## 3. Ngữ cảnh
